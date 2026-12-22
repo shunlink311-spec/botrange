@@ -5,7 +5,7 @@
 [![Release](https://img.shields.io/github/v/release/WebDecoy/botrange?label=release&color=fc519a)](https://github.com/WebDecoy/botrange/releases/latest)
 [![npm](https://img.shields.io/npm/v/botrange?logo=npm)](https://www.npmjs.com/package/botrange)
 [![Homebrew](https://img.shields.io/badge/Homebrew-webdecoy%2Ftap-FBB040?logo=homebrew&logoColor=white)](https://github.com/WebDecoy/homebrew-tap)
-[![CI](https://img.shields.io/github/actions/workflow/status/WebDecoy/botrange/ci.yml?branch=main&event=push&label=CI&logo=githubactions&logoColor=white)](https://github.com/WebDecoy/botrange/actions/workflows/ci.yml?query=branch%3Amain)
+[![CI](https://img.shields.io/github/actions/workflow/status/WebDecoy/botrange/ci.yml?branch=main&event=push&label=CI&logo=githubactions&logoColor=white)](https://github.com/WebDecoy/botrange/actions/workflows/ci.yml?query=branch%3Amain) 
 ![Go](https://img.shields.io/badge/Go-1.27+-00ADD8?logo=go)
 ![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-555)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
