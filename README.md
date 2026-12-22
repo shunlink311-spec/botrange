@@ -12,7 +12,7 @@
 
 `botrange check` shows which automated visitors your site lets through, challenges or blocks. Give it a URL and see the result for each visitor on each page. No Docker, account or site changes required.
 
-## Install
+## Install 
 
 On macOS or Linux (ARM64 or x64):
 
